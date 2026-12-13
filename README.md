@@ -2,11 +2,9 @@
 
 > WeCode Coding Club Project 5 · Security
 
-**Status: idea.** The team has not started yet. This page explains the idea. We will decide the details together. The app will be added to this repository when we start.
-
 ## The idea
 
-We get a small web app with security holes in it **on purpose**: a club notice board where members log in, write posts and add comments. It is written in Python (Flask) and uses an SQLite database.
+We get a small web app with security holes in it **on purpose**: a club notice board where members log in, write posts and add comments. It is written in Python (Flask) and uses an SQLite database. We will add the app to this repository when the project starts.
 
 The app has 5 security holes. We don't say which ones: finding them is part of the work.
 
