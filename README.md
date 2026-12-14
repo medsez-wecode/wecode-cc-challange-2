@@ -19,14 +19,14 @@ For each hole you find:
 
 ## Rules
 
-- This is a **solo** challenge. You work alone, in a private copy of this repository. We will show how when the challenge opens.
+- This is a **solo** challenge. You work alone, in your own fork of this repository.
 - Attack **only your own copy of the app, on your own computer**.
 - Never try these things on a real website or on someone else's system. Attacking a system without permission is a crime.
-- Don't share what you found before the review. Let everyone find the holes on their own.
+- **Fair play:** read other people's answer issues only after you have posted yours.
 
 ## What you hand in
 
-A short security report in your copy, with one part for each hole:
+[Open your answer issue](https://github.com/medsez-wecode/wecode-cc-challange-2/issues/new?template=answer.yml) with a link to your fork and one part for each hole:
 
 - **What:** what can an attacker do? Write it so that someone who doesn't write code understands the risk.
 - **Proof:** the name of your test.
@@ -34,7 +34,7 @@ A short security report in your copy, with one part for each hole:
 
 At the review, you show one attack and its fix live, and explain them.
 
-**Level up (optional):** add the security scanners pip-audit and gitleaks to a GitHub Actions workflow in your copy.
+**Level up (optional):** add the security scanners pip-audit and gitleaks to a GitHub Actions workflow in your fork.
 
 ## What you will learn
 
