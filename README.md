@@ -1,35 +1,40 @@
 # Break It, Fix It
 
-> WeCode Coding Club Project 5 · Security
+> WeCode Coding Club · Challenge #2 · Security
 
-## The idea
+## The story
 
-We get a small web app with security holes in it **on purpose**: a club notice board where members log in, write posts and add comments. It is written in Python (Flask) and uses an SQLite database. We will add the app to this repository when the project starts.
+The club has a small notice board app: members log in, write posts and add comments. It works. But it has **5 security holes**, put there on purpose. We don't say which ones: finding them is your job.
 
-The app has 5 security holes. We don't say which ones: finding them is part of the work.
+The app is written in Python (Flask) and uses an SQLite database. We will add it to this repository when the challenge opens.
 
-For each hole we:
+## Your mission
 
-1. Find it, like an attacker would
-2. Prove it with a test that fails
-3. Fix the code
-4. Show that the same test now passes
+For each hole you find:
+
+1. **Find it** like an attacker would. What could a bad user do?
+2. **Prove it** with a test that fails (pytest).
+3. **Fix** the code.
+4. **Show** that the same test now passes and that the app still works.
 
 ## Rules
 
-- We only attack **our own app, on our own computer**.
+- This is a **solo** challenge. You work alone, in a private copy of this repository. We will show how when the challenge opens.
+- Attack **only your own copy of the app, on your own computer**.
 - Never try these things on a real website or on someone else's system. Attacking a system without permission is a crime.
+- Don't share what you found before the review. Let everyone find the holes on their own.
 
-## The plan: 4 sessions
+## What you hand in
 
-Each session is about 2 hours.
+A short security report in your copy, with one part for each hole:
 
-| Session | Goal |
-|---|---|
-| 1 | Run the app and look at it like an attacker: who would attack it, what would they want, and how? |
-| 2 | Find the holes and prove each one with a failing test (pytest) |
-| 3 | Fix the code until all tests pass |
-| 4 | Add security scanners to GitHub Actions, then write a short security report and present it |
+- **What:** what can an attacker do? Write it so that someone who doesn't write code understands the risk.
+- **Proof:** the name of your test.
+- **Fix:** what you changed, and why it works.
+
+At the review, you show one attack and its fix live, and explain them.
+
+**Level up (optional):** add the security scanners pip-audit and gitleaks to a GitHub Actions workflow in your copy.
 
 ## What you will learn
 
@@ -38,8 +43,4 @@ Each session is about 2 hours.
 
 ## Tools
 
-Python, Flask, SQLite, pytest, pip-audit and gitleaks. Everything is free and runs on your own computer.
-
-## How we will work
-
-Like in [Project 1](https://github.com/medsez-wecode/wecode-cc-project1-vocab-memorizer): one milestone per session, small issues and one pull request per issue. We will add these when the project starts.
+Python, Flask, SQLite and pytest. Everything is free and runs on your own computer.
