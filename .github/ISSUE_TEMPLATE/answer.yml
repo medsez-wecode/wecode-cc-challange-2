@@ -1,0 +1,45 @@
+name: My answer
+description: Hand in your security report. One issue per person.
+title: "Answer: your name"
+labels: ["answer"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Work alone. Read other people's answers only after you have posted yours.
+  - type: input
+    id: code
+    attributes:
+      label: Your code
+      description: The link to your fork, with your tests and your fixes.
+      placeholder: https://github.com/your-name/wecode-cc-challange-2
+    validations:
+      required: true
+  - type: textarea
+    id: holes
+    attributes:
+      label: The holes you found
+      description: "One part for each hole. What: what can an attacker do? Write it so that someone who doesn't write code understands the risk. Proof: the name of your test. Fix: what you changed, and why it works."
+      value: |
+        ### Hole 1
+        - **What:**
+        - **Proof:**
+        - **Fix:**
+    validations:
+      required: true
+  - type: textarea
+    id: level-up
+    attributes:
+      label: Level up (optional)
+      description: Did you add pip-audit and gitleaks to a GitHub Actions workflow? Add the link to a run.
+  - type: checkboxes
+    id: before-you-send
+    attributes:
+      label: Before you send
+      options:
+        - label: All my tests pass, and the app still works.
+          required: true
+        - label: I attacked only my own copy of the app, on my own computer.
+          required: true
+        - label: I can show one attack and its fix live at the review.
+          required: true
